@@ -1,3 +1,21 @@
+[project]
+name = "finboard"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "curl-cffi>=0.17.0",
+    "fastapi>=0.165.1",
+    "httpx>=0.29.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.9",
+    "uvicorn[standard]>=0.55.0",
+    "yfinance>=1.8.0",
+]
+
 [tool.ruff]
 line-length = 100
 target-version = "py311"
@@ -40,3 +58,8 @@ module = [
     "backend.scorer_job",
 ]
 ignore_errors = true
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
